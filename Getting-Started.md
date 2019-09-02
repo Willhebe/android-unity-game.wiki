@@ -13,6 +13,6 @@ We know who we are
 1. Introduce yourself in Showing Interest section
 
 ## Work on the project itself
-1. Try creating a fork and working on own copy of the project (I "Willhebe" have called my branch WillsCopyAndroidUnityGame)
+1. Try creating a fork and working on own copy of the project (I "Willhebe" have called my branch AndroidUnityGameWillsCopy)
 2. Try solving one of the issues 
 3. Or try adding documentation to the wiki. Just by showing interest you have contributed something.
