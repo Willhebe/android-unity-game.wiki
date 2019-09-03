@@ -1,6 +1,6 @@
 Welcome to the android-unity-game wiki!
 
-The game (that does nothing) can be downloaded here for android [http://www.droidbin.com/p1djskc1ms1jafljmrl229o7lu3]
+The game (that does nothing) can be downloaded here for android [from droidbin.com](http://www.droidbin.com/p1djskc1ms1jafljmrl229o7lu3)
 
 [Getting Started](https://github.com/Willhebe/android-unity-game/wiki/Getting-Started) . Includes instructions on copying game to unity.
 
