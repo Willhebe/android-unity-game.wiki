@@ -1,3 +1,5 @@
+There are 3 screens with buttons to navigate between them. The circles on the first (intro) screen rotate around the centre of the screen
+
 ![IntroScene](https://github.com/Willhebe/android-unity-game/blob/master/Screenshot_20190903-133951_TestGitHub2.jpg)
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 ![MenuScene2](https://github.com/Willhebe/android-unity-game/blob/master/Screenshot_20190903-133940_TestGitHub2.jpg)
