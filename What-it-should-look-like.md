@@ -11,4 +11,4 @@ level 2 should look something like:
 
 ![sketch of level 2](https://github.com/Willhebe/android-unity-game/blob/AndroidUnityGameWillsCopy/gamescenelevel2blueprint.png)
 
-Much later it is intended that different patterns can be stuck together to make more complex patterns. say a level 1 ring + level 2 + level 1 + level 2 + level 1 + level 2 make a combo ring.
+Much later it is intended that different patterns can be stuck together to make more complex patterns. say a level 1 ring + level 2 + level 1 + level 2 + level 1 + level 2 make a combo ring. Maybe bring this in about level 15 when the simple patterns are getting a bit old.
